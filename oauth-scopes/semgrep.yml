@@ -1,0 +1,26 @@
+rules:
+  - id: no-token-in-url
+    languages: [typescript, javascript]
+    message: "Tokens must not appear in URL query strings (§5 — use Authorization header)"
+    severity: ERROR
+    patterns:
+      - pattern: |
+          $URL.searchParams.set("access_token", ...)
+      - pattern: |
+          $URL.searchParams.set("token", ...)
+      - pattern: |
+          "..." + $TOKEN + "?access_token=..."
+
+  - id: no-alg-none-jwt
+    languages: [typescript, javascript]
+    message: "Never pass algorithms: ['none'] to JWT verification (§2)"
+    severity: ERROR
+    pattern: |
+      jwtVerify($T, $K, { algorithms: ["none"] })
+
+  - id: no-implicit-grant
+    languages: [typescript, javascript]
+    message: "response_type=token is the implicit grant — use code instead (§3)"
+    severity: ERROR
+    pattern: |
+      "response_type=token"

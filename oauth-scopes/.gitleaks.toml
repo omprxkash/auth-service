@@ -1,0 +1,9 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "bearer-token-in-url"
+description = "Bearer token leaked in URL"
+regex = '''[Bb]earer\s+[A-Za-z0-9\-_\.]+\.[A-Za-z0-9\-_\.]+'''
+path = '''\.ts$|\.tsx$|\.js$|\.jsx$'''
+tags = ["token", "secret"]

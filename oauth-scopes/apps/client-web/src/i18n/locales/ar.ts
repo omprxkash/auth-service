@@ -1,0 +1,18 @@
+export const ar = {
+  app_title: "عرض نطاقات OAuth",
+  language_label: "اللغة",
+  login: "تسجيل الدخول",
+  logout: "تسجيل الخروج",
+  signed_in_as: "تم تسجيل الدخول كـ {{sub}}",
+  scopes_label: "النطاقات",
+  notes_heading: "ملاحظاتك",
+  no_notes: "لا توجد ملاحظات بعد — أنشئ أول ملاحظة أدناه.",
+  title_label: "العنوان",
+  body_label: "المحتوى",
+  create_note: "إنشاء ملاحظة",
+  delete: "حذف",
+  read_only_warning: "رمزك للقراءة فقط ({{scope}}). اطلب notes:write لإنشاء الملاحظات.",
+  error_generic: "حدث خطأ. حاول مرة أخرى.",
+  loading: "جاري التحميل…",
+  created_at: "أُنشئت في {{when}}",
+} as const;

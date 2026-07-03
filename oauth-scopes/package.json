@@ -1,0 +1,25 @@
+{
+  "name": "oauth-scopes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "End-to-end OAuth 2.1 monorepo — authorization server, scoped resource API, and a PKCE-aware React frontend with i18n and accessibility built in.",
+  "packageManager": "pnpm@9.12.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "build": "pnpm -r run build",
+    "typecheck": "pnpm -r run typecheck",
+    "lint": "pnpm -r run lint",
+    "test": "pnpm -r run test",
+    "test:e2e": "pnpm --filter client-web run test:e2e",
+    "audit:high": "pnpm audit --audit-level=high"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "tsx": "4.16.2",
+    "typescript": "5.5.4",
+    "vitest": "3.2.6"
+  }
+}

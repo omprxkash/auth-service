@@ -1,0 +1,18 @@
+export const es = {
+  app_title: "Demo de OAuth Scopes",
+  language_label: "Idioma",
+  login: "Iniciar sesión",
+  logout: "Cerrar sesión",
+  signed_in_as: "Sesión iniciada como {{sub}}",
+  scopes_label: "Permisos",
+  notes_heading: "Tus notas",
+  no_notes: "Aún no hay notas — crea la primera abajo.",
+  title_label: "Título",
+  body_label: "Cuerpo",
+  create_note: "Crear nota",
+  delete: "Borrar",
+  read_only_warning: "Tu token es de sólo lectura ({{scope}}). Solicita notes:write para crear notas.",
+  error_generic: "Algo salió mal. Inténtalo de nuevo.",
+  loading: "Cargando…",
+  created_at: "Creado el {{when}}",
+} as const;

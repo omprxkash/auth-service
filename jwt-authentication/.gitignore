@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+keys/*.pem
+*.js.map
+coverage/
+.DS_Store
+*.log
+scripts/make-history.ps1

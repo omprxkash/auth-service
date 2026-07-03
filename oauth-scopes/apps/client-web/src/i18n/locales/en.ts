@@ -1,0 +1,18 @@
+export const en = {
+  app_title: "OAuth Scopes Demo",
+  language_label: "Language",
+  login: "Sign in",
+  logout: "Sign out",
+  signed_in_as: "Signed in as {{sub}}",
+  scopes_label: "Scopes",
+  notes_heading: "Your notes",
+  no_notes: "No notes yet — create your first one below.",
+  title_label: "Title",
+  body_label: "Body",
+  create_note: "Create note",
+  delete: "Delete",
+  read_only_warning: "Your token is read-only ({{scope}}). Request notes:write to create notes.",
+  error_generic: "Something went wrong. Try again.",
+  loading: "Loading…",
+  created_at: "Created {{when}}",
+} as const;
